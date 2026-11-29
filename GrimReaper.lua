@@ -2,7 +2,7 @@ getgenv().MikeAmiri = {
     Key = 'API_Key_Here';
 
     ['StartUP'] = {
-        Version = 'V1.6';
+        Version = 'V1.7';
         Intro = true;
         Options = {
             SetLowGFX = false;
@@ -87,12 +87,12 @@ getgenv().MikeAmiri = {
         };
         Resolver = {
             Enabled = true;
-            AntiAimViewer = true
+            AntiAimViewer = false
         }
     };
     ['Misc'] = {
         Emotes = {
-            Enabled = false,
+            Enabled = true,
             Animations = { -- Pack is the animation pack used for emotes. Most games use 'AnimationPack'.
                 Lay   = {Enabled = true; KeyBind = 'j'; Pack = 'AnimationPack'};
                 Greet = {Enabled = true; KeyBind = 'g'; Pack = 'AnimationPack'};
@@ -192,7 +192,7 @@ getgenv().MikeAmiri = {
         HealthBarFullColor = Color3.fromRGB(7, 23, 255);
         HealthBarLowColor = Color3.fromRGB(255, 4, 4);
 
-        ArmorHealthBar = true;
+        ArmorHealthBar = false;
         ArmorHealthBarFullColor = Color3.fromRGB(0, 189, 255);
         ArmorHealthBarLowColor = Color3.fromRGB(0, 136, 198);
 
@@ -235,6 +235,3 @@ getgenv().MikeAmiri = {
         Ping190_200 = 0.1750
     }
 }
-
-
-loadstring(game:HttpGet('https://raw.githubusercontent.com/vLightwork/MikeAmiri/main/Loader.lua', true))()
