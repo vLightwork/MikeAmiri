@@ -87,7 +87,8 @@ getgenv().MikeAmiri = {
         };
         Resolver = {
             Enabled = true;
-            AntiAimViewer = false
+            AntiAimViewer = true;
+            AntiAimViewer_Method = 'Mouse Position'
         }
     };
     ['Misc'] = {
