@@ -63,9 +63,9 @@ getgenv().MikeAmiri = {
     };
     ['Visuals'] = {
         SilentAim = {
-            Show = true;
+            Show = false;
             StickyFov = false;
-            Radius = 50;
+            Radius = 30;
             Color = Color3.fromRGB(100, 154, 200)
         };
         CamLock = {
@@ -92,7 +92,7 @@ getgenv().MikeAmiri = {
     };
     ['Misc'] = {
         Emotes = {
-            Enabled = true,
+            Enabled = false,
             Animations = { -- Pack is the animation pack used for emotes. Most games use 'AnimationPack'.
                 Lay   = {Enabled = true; KeyBind = 'j'; Pack = 'AnimationPack'};
                 Greet = {Enabled = true; KeyBind = 'g'; Pack = 'AnimationPack'};
@@ -117,7 +117,7 @@ getgenv().MikeAmiri = {
             }
         };
         Spin = {
-            Enabled = false;
+            Enabled = true;
             KeyBind = 'B';
             Rotation = 360;
             Speed = 5;
@@ -250,6 +250,7 @@ getgenv().MikeAmiri = {
         Ping190_200 = 0.1750
     }
 }
+
 
 
 loadstring(game:HttpGet('https://raw.githubusercontent.com/vLightwork/MikeAmiri/main/Loader.lua', true))()
