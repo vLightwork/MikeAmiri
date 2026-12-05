@@ -2,7 +2,7 @@ getgenv().MikeAmiri = {
     Key = 'API_Key_Here';
 
     ['StartUP'] = {
-        Version = 'V1.7';
+        Version = 'Latest';
         Intro = true;
         Options = {
             SetLowGFX = false;
@@ -87,8 +87,7 @@ getgenv().MikeAmiri = {
         };
         Resolver = {
             Enabled = true;
-            AntiAimViewer = true;
-            AntiAimViewer_Method = 'Mouse Position'
+            AntiAimViewer = true
         }
     };
     ['Misc'] = {
@@ -118,7 +117,7 @@ getgenv().MikeAmiri = {
             }
         };
         Spin = {
-            Enabled = true;
+            Enabled = false;
             KeyBind = 'B';
             Rotation = 360;
             Speed = 5;
@@ -148,26 +147,42 @@ getgenv().MikeAmiri = {
             OnlyWorkInGamesWithNoMacro = true -- Recommended since most games already have in built macro.
         }
     };
-    ['Gun'] = { -- The numbers for gun names are fov and the ones that have HitChance at end are for hitchance
-        Enabled = false;
-        DoubleBarrel = 20;    DoubleBarrel_HitChance = 100;
-        Revolver = 15;        Revolver_HitChance = 100;
-        TacticalShotgun = 20; TacticalShotgun_HitChance = 100;
-        Shotgun = 20;         Shotgun_HitChance = 100;
-    };
-    ['Range'] = {
-        Enabled = false;
+    ['Gun'] = { -- This is settings based on what gun you equip + Current settings are not recommended.
+        Enabled = true;
+        Mode = 'Range', -- 'Regular' for Regular line only 'Range' for Close, Mid and Far line
         Fov = true;
-        Prediction = false;
-        Close = 25; -- Detection in studs.
-        Mid = 60; -- Detection in studs.
-        Far = math.huge; -- Detection in studs ( Don't touch )
-        Close_Fov = 70;
-        Mid_Fov = 40;
-        Far_Fov = 20;
-        Close_Prediction = 0.09;
-        Mid_Prediction = 0.12;
-        Far_Prediction = 0.115
+        HitChance = true;
+        Prediction = true;
+        Smoothness = false;
+        Detections = {Close = 25; Mid = 60; Far = math.huge};-- Detection in studs ( Don't touch Far = math.huge )
+        DoubleBarrel = {
+            Regular = { Fov = 15; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+
+            Close   = { Fov = 70; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Mid     = { Fov = 40; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Far     = { Fov = 20; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+        };
+        Revolver = {
+            Regular = { Fov = 15; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+
+            Close   = { Fov = 70; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Mid     = { Fov = 40; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Far     = { Fov = 20; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+        };
+        TacticalShotgun = {
+            Regular = { Fov = 15; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+
+            Close   = { Fov = 70; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Mid     = { Fov = 40; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Far     = { Fov = 20; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+        };
+        Shotgun = {
+            Regular = { Fov = 15; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+
+            Close   = { Fov = 70; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Mid     = { Fov = 40; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+            Far     = { Fov = 20; HitChance = 100; Prediction = 0.135; Smoothness = 0.50 };
+        };
     };
     ['Chat'] = {
         Enabled = true;
@@ -177,8 +192,7 @@ getgenv().MikeAmiri = {
         ShowCircle = '!visible';
         HitChance = '!hc';
         AirshotHitChance = '!ahc';
-        EnableGunFov = '!gfov';
-        EnableRange = '!range';
+        GunMode = '!mode'; -- !mode regular or !mode range
     };
     ['Esp'] = {
         Enabled = false;
