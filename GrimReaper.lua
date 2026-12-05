@@ -148,7 +148,7 @@ getgenv().MikeAmiri = {
         }
     };
     ['Gun'] = { -- This is settings based on what gun you equip + Current settings are not recommended.
-        Enabled = true;
+        Enabled = false;
         Mode = 'Regular', -- 'Regular' for Regular line only 'Range' for Close, Mid and Far line
         Fov = true;
         HitChance = true;
