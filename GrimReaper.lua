@@ -133,10 +133,10 @@ getgenv().MikeAmiri = {
             };
             Jump = {
                 Enabled = true;
-                NoJumpCoolDown = true;
+                NoJumpCoolDown = false;
                 Notifications = true;
                 KeyBind = 'T';
-                Power = 100;
+                Power = 250;
             }
         };
         Macro = {
@@ -224,7 +224,7 @@ getgenv().MikeAmiri = {
         CrewColor = Color3.fromRGB(127, 255, 212);
 
         Distance = true;
-        MaxDistance = 9999;
+        MaxDistance = 750;
         DistanceColor = Color3.fromRGB(255,255,255);
     };
     ['AutoPrediction'] = {
